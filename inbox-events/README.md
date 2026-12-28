@@ -1,6 +1,6 @@
 # inbox-events
 
-A small MCP server that sends one MCP Event, `email.received`, by poll or push. It goes with the MCPJam post [What Are MCP Events, and When Should You Use Them?](https://www.mcpjam.com/blog/mcp-events-explained-and-tested)
+A small MCP server that sends one MCP Event, `email.received`, by poll or push. It goes with the MCPJam post [What Are MCP Events? How Your MCP Server Can Notify AI Agents](https://www.mcpjam.com/blog/mcp-events-explained-and-tested)
 
 The inbox is a mock, so no real email is sent. It's kept in memory, so restarting the server clears it.
 
