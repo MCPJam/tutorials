@@ -1,0 +1,13 @@
+{
+  "name": "inbox-events",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Smallest MCP server we could write that emits an MCP Event (email.received) by poll and push.",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "^4.6.7"
+  }
+}
